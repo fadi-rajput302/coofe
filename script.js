@@ -31,3 +31,13 @@ const swiper = new Swiper('.slider-container', {
         }
     }
 });
+// Contact Form Submit
+const contactForm = document.querySelector("#contact-form");
+
+contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    alert("Message Submitted Successfully!");
+
+    contactForm.reset();
+});
